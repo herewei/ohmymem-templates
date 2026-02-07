@@ -1,0 +1,26 @@
+name: "Go"
+id: "go"
+type: "language"                    # language | framework | context
+version: "1.0.0"
+description: "Go language best practices and conventions"
+
+# Detection rules
+detect:
+  files:
+    - "go.mod"
+  content_match:
+    - file: "go.mod"
+      pattern: "^module\\s+"
+
+# Compatibility
+compatibility:
+  min_version: "1.21"
+  
+# Dependencies (optional, used by frameworks)
+parent: null
+
+# Tags (for search and categorization)
+tags:
+  - "backend"
+  - "systems"
+  - "compiled"
